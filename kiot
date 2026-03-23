@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>KitLab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {margin:0;font-family:Arial;background:#f5f5f5;}
+    header {background:#111;color:#fff;padding:15px;text-align:center;}
+    nav a {color:white;margin:0 10px;text-decoration:none;}
+    .hero {padding:40px;text-align:center;}
+    .products {display:flex;gap:20px;justify-content:center;flex-wrap:wrap;}
+    .card {background:white;padding:15px;border-radius:10px;width:200px;text-align:center;}
+    button {background:#25D366;color:white;border:none;padding:10px;border-radius:5px;cursor:pointer;}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>KitLab</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Contatti</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Le migliori maglie da calcio</h2>
+  <p>Originali, retro e personalizzate</p>
+</section>
+
+<section class="products">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" width="100%">
+    <h3>Maglia Juventus</h3>
+    <p>€39.99</p>
+    <button onclick="ordina('Maglia Juventus')">Ordina</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" width="100%">
+    <h3>Maglia Milan</h3>
+    <p>€39.99</p>
+    <button onclick="ordina('Maglia Milan')">Ordina</button>
+  </div>
+
+</section>
+
+<script>
+function ordina(nome){
+  window.open(`https://wa.me/393487664175?text=Ciao voglio ordinare ${nome}`)
+}
+</script>
+
+</body>
+</html>
